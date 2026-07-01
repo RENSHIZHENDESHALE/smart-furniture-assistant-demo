@@ -679,6 +679,65 @@ input[type="text"]:focus {
   gap: 10px;
 }
 
+.news-briefing {
+  margin-bottom: 12px;
+}
+
+.briefing-card {
+  border: 1px solid rgba(47, 125, 92, 0.22);
+  border-radius: 8px;
+  background: linear-gradient(180deg, #f2faf4, #ffffff);
+  padding: 13px;
+}
+
+.briefing-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.briefing-heading span {
+  border-radius: 8px;
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 8px;
+  background: var(--green-soft);
+  color: #194a34;
+  font-size: 11px;
+  font-weight: 850;
+}
+
+.briefing-heading strong {
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.briefing-card p,
+.briefing-card li {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.briefing-card p {
+  margin: 0;
+}
+
+.briefing-card ul {
+  display: grid;
+  gap: 6px;
+  margin: 10px 0;
+  padding-left: 18px;
+}
+
+.briefing-note {
+  color: #315f47 !important;
+  font-weight: 700;
+}
+
 .news-card {
   border: 1px solid var(--line);
   border-radius: 8px;

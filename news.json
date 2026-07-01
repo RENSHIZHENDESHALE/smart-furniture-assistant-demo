@@ -1,51 +1,82 @@
 {
   "status": "live",
-  "fetchedAt": "2026-07-01T05:24:15.902Z",
+  "fetchedAt": "2026-07-01T05:33:28.951Z",
+  "briefing": {
+    "title": "今日新闻汇总",
+    "lead": "已从 5 个中文新闻源读取 8 条事实新闻，重点集中在科技、智能家居、AI 与科技。",
+    "bullets": [
+      "AI/科技：Anthropic发布Claude Science，AI开始像研二学生一样做科研（麻省理工科技评论）。",
+      "智能家居：小米18Pro的独立AI键好用吗（新浪网）。",
+      "中文综合：南共市第68届首脑会议开幕（RFI 中文）。",
+      "科技：奕派科技6月交付23231辆，上半年累计交付同比增长21%，奕派M8预售持续火爆（搜狐网）。"
+    ],
+    "projectNote": "和这个智能家居助手最相关的是：小米18Pro的独立AI键好用吗。这能帮助面试官看到新闻、天气和家居控制如何放进同一个早晨 Agent 流程。",
+    "spokenText": "已从 5 个中文新闻源读取 8 条事实新闻，重点集中在科技、智能家居、AI 与科技。 AI/科技：Anthropic发布Claude Science，AI开始像研二学生一样做科研（麻省理工科技评论）。 智能家居：小米18Pro的独立AI键好用吗（新浪网）。 中文综合：南共市第68届首脑会议开幕（RFI 中文）。 科技：奕派科技6月交付23231辆，上半年累计交付同比增长21%，奕派M8预售持续火爆（搜狐网）。 和这个智能家居助手最相关的是：小米18Pro的独立AI键好用吗。这能帮助面试官看到新闻、天气和家居控制如何放进同一个早晨 Agent 流程。",
+    "failedSourceCount": 0
+  },
   "articles": [
     {
-      "id": "nyt-tech-1bda0ji",
-      "category": "Technology",
-      "source": "The New York Times",
-      "title": "Chinese A.I. Models Gain Ground on Anthropic and OpenAI",
-      "summary": "Silicon Valley engineers recently flocked to new technology from a Chinese company, Z.ai, that is almost as good as its American competitors but much cheaper.",
-      "url": "https://www.nytimes.com/2026/06/25/technology/zai-china-artificial-intelligence-models.html",
-      "publishedAt": "2026-07-01T05:16:15.000Z"
+      "id": "google-tech-cli0sg",
+      "category": "科技",
+      "source": "麻省理工科技评论",
+      "title": "Anthropic发布Claude Science，AI开始像研二学生一样做科研",
+      "summary": "这条报道来自麻省理工科技评论，属于科技方向；点击标题可以查看原文。",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzWnVWeFdILTVvNl9NQnMzdkhBSVJrNU5FdmcwQmZrQjh0WTZ0c2NCbXVOM09zNmIwMXBvWWxSVjljWkpmRGlFRGVhNDRBVW5fdWszcENFYw?oc=5",
+      "publishedAt": "2026-07-01T05:26:41.000Z"
     },
     {
-      "id": "npr-top-1ppkp9t",
-      "category": "Top Stories",
-      "source": "NPR News",
-      "title": "Win or go home: The U.S. to face Bosnia and Herzegovina in World Cup knockout game",
-      "summary": "The U.S. men's team is favored in Wednesday's must-win Round of 32 match — but they haven't beaten a European team since 2021, nor won a World Cup knockout game since 2002.",
-      "url": "https://www.npr.org/2026/07/01/nx-s1-5876418/2026-world-cup-fifa-usmnt-bosnia-herzegovina-round-of-32",
-      "publishedAt": "2026-07-01T05:00:00.000Z"
+      "id": "google-tech-ypu1fv",
+      "category": "科技",
+      "source": "搜狐网",
+      "title": "奕派科技6月交付23231辆，上半年累计交付同比增长21%，奕派M8预售持续火爆",
+      "summary": "这条报道来自搜狐网，属于科技方向；点击标题可以查看原文。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUzRTMDFrSmV1YjdNV0xHUTk5eVpLejBmSXRXRDF3SFJ6QVlESGVjVElJbldzMkktVmNFdXRETDYxU0pYSFpad3dHNnN6UF9QSzV3ZFJ0Tl9SeEpUcWIza3RVdjl5dGI1UTJDUTVxbU9CMEhYcmVtMkpHU1JqZUhEUG1YaFNvQUxZ?oc=5",
+      "publishedAt": "2026-07-01T05:25:23.000Z"
     },
     {
-      "id": "npr-top-10kb4b4",
-      "category": "Top Stories",
-      "source": "NPR News",
-      "title": "Democratic socialist Melat Kiros poised to become the first Gen Z woman in Congress",
-      "summary": "Kiros, a political newcomer, topped 15-term-incumbent Diana DeGette in the Democratic primary in Colorado's 1st Congressional District, a reliably blue House seat.",
-      "url": "https://www.npr.org/2026/07/01/nx-s1-5876122/colorado-primary-election-melat-kiros-democratic-socialist",
-      "publishedAt": "2026-07-01T04:06:32.000Z"
+      "id": "google-smart-home-wv73zo",
+      "category": "智能家居",
+      "source": "新浪网",
+      "title": "小米18Pro的独立AI键好用吗",
+      "summary": "这条报道来自新浪网，属于智能家居方向；点击标题可以查看原文。",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTFplWnQ4Q2g2bGJiWVloWER6dW1zaHVpRXh2T0tKRjBtbUlFSDFOTU9WUVpiQlN5dm1GeVlpS3FzVUdmWUhjNzdGVktaWmYtUXYyV3hTYms2LWxvbFZXSzI2Z3ZpY2l3TWRsdFFwUkhlcnEzc0thV1lDTTJWSTVLcg?oc=5",
+      "publishedAt": "2026-07-01T04:40:00.000Z"
     },
     {
-      "id": "bbc-world-mtvrw2",
-      "category": "World",
-      "source": "BBC World",
-      "title": "Anthropic says US lifts export ban on its advanced AI tools",
-      "summary": "Fable and Mythos were abruptly suspended in June over concerns that they could be used by hackers.",
-      "url": "https://www.bbc.co.uk/news/articles/cdr42623e1do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-07-01T03:39:44.000Z"
+      "id": "google-ai-106h34y",
+      "category": "AI 与科技",
+      "source": "新浪网",
+      "title": "AI人工智能ETF平安（512930）涨6.02%，半日成交额1.97亿元",
+      "summary": "这条报道来自新浪网，属于AI 与科技方向；点击标题可以查看原文。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HRV9mMjg1eTl3bm95XzJEOTI0d3pWNnZRMy1CamJuYXY2UWp6UVp5OEVZTFNFRUNQbVk4QTNOb01jTWtlTEpBaURVbWZOQ3BvdG5BVEZJZ29xZThQd3R1NFhDNHhHSnhfNjlOeHFRQ254Zw?oc=5",
+      "publishedAt": "2026-07-01T04:22:21.000Z"
     },
     {
-      "id": "bbc-world-jvdm56",
-      "category": "World",
-      "source": "BBC World",
-      "title": "Trump made more than $1bn from crypto in first year back in office",
-      "summary": "The president's crypto income far outpaces his earnings from real estate and Trump-themed items such as watches.",
-      "url": "https://www.bbc.co.uk/news/articles/cvgmv98ez3zo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-07-01T03:31:08.000Z"
+      "id": "google-ai-3rgdt7",
+      "category": "AI 与科技",
+      "source": "搜狐网",
+      "title": "人工智能产业日报(06.30) : AI产业加速",
+      "summary": "这条报道来自搜狐网，属于AI 与科技方向；点击标题可以查看原文。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGRSWldmQ3M4VTN4cWhRbFp3dXJ1eG9BOVhHRGE0MTVCdXkyUVM0dmo2ZlZGYmVRbnFqZmZESDlCSU1BT1NUTlFQY2Y0di1xb2JXalo1SlB0YnVOeV9mZVdyZW1fZ3A2MFRDSllKMjluMFg5azhZM2VrMl8wT2VjS0FQQXYzQU9o?oc=5",
+      "publishedAt": "2026-07-01T03:58:00.000Z"
+    },
+    {
+      "id": "google-smart-home-18duklz",
+      "category": "智能家居",
+      "source": "新浪网",
+      "title": "TCL智能空调App支持安卓手机下载吗？",
+      "summary": "这条报道来自新浪网，属于智能家居方向；点击标题可以查看原文。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kU3FqQnJvcEtQajZkQ1hBVTZBVUtIdmpULWNpZGxIelllVzFzRVZFbDhCV2h5YTFhYU4xR2lxbHJHYm5vS2JNS2dlbk95dmV4MVZLUmFReThLOU1rZTNSOWFrRlV3RmFSN1lUb3F2ckEyZw?oc=5",
+      "publishedAt": "2026-06-30T21:02:45.000Z"
+    },
+    {
+      "id": "rfi-cn-10qbaw5",
+      "category": "国际",
+      "source": "RFI 中文",
+      "title": "南共市第68届首脑会议开幕",
+      "summary": "第68届南方共同市场国家元首峰会周二在亚松森（Asunción）开幕。巴拉圭总统圣地亚哥·培尼亚（Santiago Peña）在会上严厉批评了他认为南方共同市场与欧盟达成的协议在该组织内部造成的“不均等”现象。",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20260630-%E5%8D%97%E5%85%B1%E5%B8%82%E7%AC%AC68%E5%B1%8A%E9%A6%96%E8%84%91%E4%BC%9A%E8%AE%AE%E5%BC%80%E5%B9%95",
+      "publishedAt": "2026-06-30T20:52:23.000Z"
     },
     {
       "id": "bbc-zh-1sdb9k6",
@@ -55,51 +86,33 @@
       "summary": "美國紐約南區聯邦法院法官表示，流亡商人郭文貴「利用了那些希望為中國帶來民主的人」，騙取金錢以過奢華生活。",
       "url": "https://www.bbc.com/zhongwen/articles/cy8dpl03e3xo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-06-30T05:24:58.000Z"
-    },
-    {
-      "id": "bbc-zh-5wq5jv",
-      "category": "中文新闻",
-      "source": "BBC 中文",
-      "title": "27航班、24場比賽 國際足總主席如何穿梭世界盃",
-      "summary": "國際足協主席因凡蒂諾迄今已在整個北美洲累積飛行數以千計的飛行里程。",
-      "url": "https://www.bbc.com/zhongwen/articles/cr5j7q29vmjo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-06-29T11:41:41.000Z"
-    },
-    {
-      "id": "home-assistant-17dosw0",
-      "category": "Smart Home",
-      "source": "Home Assistant Blog",
-      "title": "The Matter upgrade you’ve been waiting for",
-      "summary": "点击查看原文。",
-      "url": "https://www.home-assistant.io/blog/2026/06/23/the-matter-upgrade-youve-been-waiting-for/",
-      "publishedAt": "2026-06-23T00:00:00.000Z"
     }
   ],
   "sources": [
     {
+      "category": "AI 与科技",
+      "source": "Google 新闻 / AI",
+      "url": "https://news.google.com/rss/search?q=AI%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    },
+    {
+      "category": "智能家居",
+      "source": "Google 新闻 / 智能家居",
+      "url": "https://news.google.com/rss/search?q=%E6%99%BA%E8%83%BD%E5%AE%B6%E5%B1%85&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    },
+    {
+      "category": "科技",
+      "source": "Google 新闻 / 科技",
+      "url": "https://news.google.com/rss/search?q=%E7%A7%91%E6%8A%80&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    },
+    {
       "category": "中文新闻",
       "source": "BBC 中文",
-      "url": "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"
+      "url": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"
     },
     {
-      "category": "World",
-      "source": "BBC World",
-      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
-    },
-    {
-      "category": "Top Stories",
-      "source": "NPR News",
-      "url": "https://feeds.npr.org/1001/rss.xml"
-    },
-    {
-      "category": "Technology",
-      "source": "The New York Times",
-      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-    },
-    {
-      "category": "Smart Home",
-      "source": "Home Assistant Blog",
-      "url": "https://www.home-assistant.io/atom.xml"
+      "category": "国际",
+      "source": "RFI 中文",
+      "url": "https://www.rfi.fr/cn/rss"
     }
   ],
   "failures": []

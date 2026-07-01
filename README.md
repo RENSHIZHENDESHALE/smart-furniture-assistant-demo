@@ -16,7 +16,7 @@ https://renshizhendeshale.github.io/smart-furniture-assistant-demo/
 - 闹钟后进入“起床交互”状态。
 - 支持语音播报和语音识别；浏览器不支持时可用文字输入。
 - 可以问“今天天气如何”，天气数据来自 Open-Meteo，默认城市是 New York City。
-- Web demo 和 iPhone 原生 App 都可以问“今天有什么新闻”“新闻简报”。GitHub Pages 版本读取发布时生成的事实新闻快照 `news.json`；本地 Node 版本通过 `/api/news` 读取 BBC 中文、BBC World、NPR News、NYTimes Technology 和 Home Assistant Blog 等公开 RSS，并显示来源、发布时间和原文链接。
+- Web demo 和 iPhone 原生 App 都可以问“今天有什么新闻”“新闻简报”。GitHub Pages 版本读取发布时生成的事实新闻快照 `news.json`；本地 Node 版本通过 `/api/news` 读取中文 RSS/Google News 中文聚合，并显示中文汇总、要点、来源、发布时间和原文链接。
 - 可以说“打开窗帘”“开灯”“启动咖啡机”“再睡十分钟”。
 - 可以点“一键面试演示”，自动展示闹钟触发、起床模式、多设备联动、天气新闻简报和 Agent Trace。
 - 右侧状态机会显示当前处于待机、响铃、交互、识别意图还是执行动作。

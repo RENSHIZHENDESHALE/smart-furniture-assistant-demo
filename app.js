@@ -13,6 +13,7 @@ const els = {
   resetDemoBtn: document.querySelector("#resetDemoBtn"),
   refreshNewsBtn: document.querySelector("#refreshNewsBtn"),
   newsStatus: document.querySelector("#newsStatus"),
+  newsSummary: document.querySelector("#newsSummary"),
   newsList: document.querySelector("#newsList"),
   alarmTime: document.querySelector("#alarmTime"),
   alarmArmed: document.querySelector("#alarmArmed"),
@@ -85,6 +86,7 @@ const state = {
   useLocation: storage.get("useLocation", true),
   autoListen: storage.get("autoListen", true),
   newsItems: storage.get(NEWS_CACHE_KEY, []),
+  newsBriefing: storage.get("newsBriefing", null),
   newsStatus: storage.get("newsStatus", "loading"),
   newsFetchedAt: storage.get("newsFetchedAt", ""),
   newsFailures: [],
@@ -526,6 +528,10 @@ function buildNewsSpeech() {
     return "事实新闻源还没有连接成功，请稍后点刷新新闻。";
   }
 
+  if (state.newsBriefing?.spokenText) {
+    return state.newsBriefing.spokenText;
+  }
+
   return state.newsItems
     .slice(0, 4)
     .map((item) => `${item.category || "新闻"}方面，${item.source}：${item.title}。${item.summary || ""}`)
@@ -558,10 +564,12 @@ async function loadNews(options = {}) {
     }
 
     state.newsItems = items;
+    state.newsBriefing = payload.briefing || buildFallbackBriefing(items);
     state.newsStatus = payload.status || "live";
     state.newsFetchedAt = payload.fetchedAt || new Date().toISOString();
     state.newsFailures = Array.isArray(payload.failures) ? payload.failures : [];
     storage.set(NEWS_CACHE_KEY, state.newsItems);
+    storage.set("newsBriefing", state.newsBriefing);
     storage.set("newsStatus", state.newsStatus);
     storage.set("newsFetchedAt", state.newsFetchedAt);
 
@@ -638,6 +646,19 @@ function buildNewsStatusText() {
   if (state.newsStatus === "cached") return `实时源暂时失败，显示浏览器上次成功缓存。${timeText}`;
   if (state.newsError) return `事实新闻暂时不可用：${state.newsError}`;
   return "事实新闻源暂时不可用。";
+}
+
+function buildFallbackBriefing(items) {
+  const categories = uniqueValues(items.map((item) => item.category || "新闻")).slice(0, 3);
+  const bullets = items.slice(0, 3).map((item) => `${item.category || "新闻"}：${item.title}（${item.source}）。`);
+  const lead = `已读取 ${items.length} 条事实新闻，重点集中在${categories.join("、")}。`;
+  return {
+    title: "今日新闻汇总",
+    lead,
+    bullets,
+    projectNote: "页面会把新闻、天气和家居控制合成早晨 Agent 的一个连续体验。",
+    spokenText: `${lead} ${bullets.join(" ")}`,
+  };
 }
 
 function formatDateTime(value) {
@@ -1234,6 +1255,7 @@ function render() {
   els.newsStatus.textContent = buildNewsStatusText();
   els.refreshNewsBtn.disabled = state.newsLoading;
   els.refreshNewsBtn.textContent = state.newsLoading ? "…" : "↻";
+  els.newsSummary.innerHTML = state.newsItems.length ? renderNewsBriefing(state.newsBriefing || buildFallbackBriefing(state.newsItems)) : "";
 
   if (!state.newsItems.length) {
     els.newsList.innerHTML = `
@@ -1249,6 +1271,23 @@ function render() {
   } else {
     els.newsList.innerHTML = state.newsItems.map(renderNewsCard).join("");
   }
+}
+
+function renderNewsBriefing(briefing) {
+  const bullets = Array.isArray(briefing?.bullets) ? briefing.bullets : [];
+  return `
+    <article class="briefing-card">
+      <div class="briefing-heading">
+        <span>智能汇总</span>
+        <strong>${escapeHtml(briefing?.title || "今日新闻汇总")}</strong>
+      </div>
+      <p>${escapeHtml(briefing?.lead || "已读取事实新闻，正在生成汇总。")}</p>
+      <ul>
+        ${bullets.map((bullet) => `<li>${escapeHtml(bullet)}</li>`).join("")}
+      </ul>
+      ${briefing?.projectNote ? `<p class="briefing-note">${escapeHtml(briefing.projectNote)}</p>` : ""}
+    </article>
+  `;
 }
 
 function renderNewsCard(item) {
