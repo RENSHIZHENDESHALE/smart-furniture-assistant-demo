@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智能家具助手 - 起床语音场景</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Morning Routine Agent</p>
+          <h1>智能家具助手</h1>
+        </div>
+        <div class="status-cluster">
+          <span id="clock" class="clock">--:--</span>
+          <span id="statePill" class="state-pill">待机</span>
+        </div>
+      </header>
+
+      <main class="dashboard">
+        <section class="stage-panel" aria-labelledby="stageTitle">
+          <div class="room-visual" aria-hidden="true">
+            <div class="sun"></div>
+            <div class="window">
+              <div id="curtainLeft" class="curtain curtain-left"></div>
+              <div id="curtainRight" class="curtain curtain-right"></div>
+            </div>
+            <div id="lampGlow" class="lamp-glow"></div>
+            <div class="bed">
+              <div class="pillow"></div>
+              <div class="blanket"></div>
+            </div>
+            <div id="voiceWave" class="voice-wave">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="stage-copy">
+            <p class="eyebrow">当前场景</p>
+            <h2 id="stageTitle">等待早晨闹钟</h2>
+            <p id="stageDescription">
+              设置闹钟后，响铃会进入起床交互状态。你可以问天气、让它开灯、打开窗帘，或者说再睡十分钟。
+            </p>
+          </div>
+
+          <div class="primary-actions" aria-label="主要操作">
+            <button id="runDemoBtn" class="button button-primary" type="button">
+              <span class="button-icon">▶</span>
+              一键面试演示
+            </button>
+            <button id="enableVoiceBtn" class="button button-secondary" type="button">
+              <span class="button-icon">◉</span>
+              启用语音
+            </button>
+            <button id="simulateAlarmBtn" class="button button-secondary" type="button">
+              <span class="button-icon">▶</span>
+              模拟响铃
+            </button>
+            <button id="listenBtn" class="button button-dark" type="button">
+              <span class="button-icon">●</span>
+              开始听你说
+            </button>
+          </div>
+        </section>
+
+        <section class="demo-panel" aria-labelledby="demoTitle">
+          <div class="section-heading compact-heading">
+            <div>
+              <p class="eyebrow">Interview Demo</p>
+              <h2 id="demoTitle">演示脚本</h2>
+            </div>
+          </div>
+
+          <div class="demo-actions">
+            <button id="routineDemoBtn" class="script-chip" type="button">起床模式</button>
+            <button id="comboDemoBtn" class="script-chip" type="button">开灯并打开窗帘</button>
+            <button id="briefDemoBtn" class="script-chip" type="button">天气和新闻</button>
+            <button id="resetDemoBtn" class="script-chip muted" type="button">重置</button>
+          </div>
+
+          <ol class="demo-script">
+            <li>先点“一键面试演示”，展示闹钟触发后进入上下文会话。</li>
+            <li>展示一句话多动作：开灯、拉开窗帘、启动咖啡机。</li>
+            <li>再展示天气和事实新闻简报，说明新闻来源、发布时间和链接可追溯。</li>
+          </ol>
+        </section>
+
+        <section class="news-panel" aria-labelledby="newsTitle">
+          <div class="section-heading compact-heading">
+            <div>
+              <p class="eyebrow">Morning News</p>
+              <h2 id="newsTitle">早间新闻</h2>
+            </div>
+            <button id="refreshNewsBtn" class="icon-button" type="button" aria-label="刷新事实新闻" title="刷新事实新闻">
+              ↻
+            </button>
+          </div>
+          <p id="newsStatus" class="news-status">正在连接事实新闻源。</p>
+          <div id="newsList" class="news-list" aria-live="polite"></div>
+        </section>
+
+        <section class="voice-panel" aria-labelledby="voiceTitle">
+          <div class="section-heading compact-heading">
+            <div>
+              <p class="eyebrow">Voice Check</p>
+              <h2 id="voiceTitle">手机语音检测</h2>
+            </div>
+            <button id="diagnoseVoiceBtn" class="icon-button" type="button" aria-label="检测语音能力" title="检测语音能力">
+              ?
+            </button>
+          </div>
+          <p id="voiceStatusText" class="voice-status-text">正在检测当前浏览器的语音能力。</p>
+          <ul id="voiceStatusDetails" class="voice-status-list"></ul>
+        </section>
+
+        <section class="control-panel" aria-labelledby="alarmTitle">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Alarm</p>
+              <h2 id="alarmTitle">起床闹钟</h2>
+            </div>
+            <label class="switch">
+              <input id="alarmArmed" type="checkbox" checked />
+              <span>启用</span>
+            </label>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              <span>闹钟时间</span>
+              <input id="alarmTime" type="time" value="07:30" />
+            </label>
+            <label>
+              <span>默认城市</span>
+              <input id="cityInput" type="text" value="New York City" autocomplete="address-level2" />
+            </label>
+          </div>
+
+          <div class="setting-row">
+            <label class="checkbox-line">
+              <input id="useLocation" type="checkbox" checked />
+              <span>天气优先使用当前位置</span>
+            </label>
+            <label class="checkbox-line">
+              <input id="autoListen" type="checkbox" checked />
+              <span>闹钟后自动尝试聆听</span>
+            </label>
+          </div>
+
+          <button id="saveAlarmBtn" class="button button-secondary full-width" type="button">
+            <span class="button-icon">✓</span>
+            保存早晨场景
+          </button>
+        </section>
+
+        <section class="chat-panel" aria-labelledby="chatTitle">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Conversation</p>
+              <h2 id="chatTitle">语音交互</h2>
+            </div>
+            <button id="clearLogBtn" class="icon-button" type="button" aria-label="清空对话记录" title="清空对话记录">
+              ×
+            </button>
+          </div>
+
+          <div id="conversationLog" class="conversation-log" aria-live="polite"></div>
+
+          <form id="textCommandForm" class="command-form">
+            <label class="sr-only" for="textCommand">文字输入</label>
+            <input
+              id="textCommand"
+              type="text"
+              placeholder="试试：今天天气如何 / 打开窗帘 / 再睡十分钟"
+              autocomplete="off"
+            />
+            <button class="icon-button send-button" type="submit" aria-label="发送" title="发送">➜</button>
+          </form>
+        </section>
+
+        <section class="devices-panel" aria-labelledby="devicesTitle">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Home</p>
+              <h2 id="devicesTitle">家具状态</h2>
+            </div>
+          </div>
+
+          <div class="device-grid">
+            <button id="lightsDevice" class="device-tile" type="button">
+              <span class="device-icon">◐</span>
+              <span>
+                <strong>卧室灯</strong>
+                <em id="lightsState">关闭</em>
+              </span>
+            </button>
+            <button id="curtainsDevice" class="device-tile" type="button">
+              <span class="device-icon">▥</span>
+              <span>
+                <strong>窗帘</strong>
+                <em id="curtainsState">关闭</em>
+              </span>
+            </button>
+            <button id="coffeeDevice" class="device-tile" type="button">
+              <span class="device-icon">☕</span>
+              <span>
+                <strong>咖啡机</strong>
+                <em id="coffeeState">待机</em>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <section class="agent-panel" aria-labelledby="agentTitle">
+          <div class="section-heading compact-heading">
+            <div>
+              <p class="eyebrow">Agent Trace</p>
+              <h2 id="agentTitle">决策流</h2>
+            </div>
+          </div>
+          <div id="agentTrace" class="agent-trace" aria-live="polite"></div>
+        </section>
+
+        <section class="routine-panel" aria-labelledby="routineTitle">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Morning Flow</p>
+              <h2 id="routineTitle">状态机</h2>
+            </div>
+          </div>
+
+          <ol class="state-list">
+            <li id="stepIdle" class="active"><span>待机</span></li>
+            <li id="stepRinging"><span>闹钟响起</span></li>
+            <li id="stepSession"><span>起床交互</span></li>
+            <li id="stepIntent"><span>识别意图</span></li>
+            <li id="stepAction"><span>播报或执行</span></li>
+          </ol>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

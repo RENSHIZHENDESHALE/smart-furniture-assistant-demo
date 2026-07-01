@@ -1,0 +1,106 @@
+{
+  "status": "live",
+  "fetchedAt": "2026-07-01T05:24:15.902Z",
+  "articles": [
+    {
+      "id": "nyt-tech-1bda0ji",
+      "category": "Technology",
+      "source": "The New York Times",
+      "title": "Chinese A.I. Models Gain Ground on Anthropic and OpenAI",
+      "summary": "Silicon Valley engineers recently flocked to new technology from a Chinese company, Z.ai, that is almost as good as its American competitors but much cheaper.",
+      "url": "https://www.nytimes.com/2026/06/25/technology/zai-china-artificial-intelligence-models.html",
+      "publishedAt": "2026-07-01T05:16:15.000Z"
+    },
+    {
+      "id": "npr-top-1ppkp9t",
+      "category": "Top Stories",
+      "source": "NPR News",
+      "title": "Win or go home: The U.S. to face Bosnia and Herzegovina in World Cup knockout game",
+      "summary": "The U.S. men's team is favored in Wednesday's must-win Round of 32 match — but they haven't beaten a European team since 2021, nor won a World Cup knockout game since 2002.",
+      "url": "https://www.npr.org/2026/07/01/nx-s1-5876418/2026-world-cup-fifa-usmnt-bosnia-herzegovina-round-of-32",
+      "publishedAt": "2026-07-01T05:00:00.000Z"
+    },
+    {
+      "id": "npr-top-10kb4b4",
+      "category": "Top Stories",
+      "source": "NPR News",
+      "title": "Democratic socialist Melat Kiros poised to become the first Gen Z woman in Congress",
+      "summary": "Kiros, a political newcomer, topped 15-term-incumbent Diana DeGette in the Democratic primary in Colorado's 1st Congressional District, a reliably blue House seat.",
+      "url": "https://www.npr.org/2026/07/01/nx-s1-5876122/colorado-primary-election-melat-kiros-democratic-socialist",
+      "publishedAt": "2026-07-01T04:06:32.000Z"
+    },
+    {
+      "id": "bbc-world-mtvrw2",
+      "category": "World",
+      "source": "BBC World",
+      "title": "Anthropic says US lifts export ban on its advanced AI tools",
+      "summary": "Fable and Mythos were abruptly suspended in June over concerns that they could be used by hackers.",
+      "url": "https://www.bbc.co.uk/news/articles/cdr42623e1do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-07-01T03:39:44.000Z"
+    },
+    {
+      "id": "bbc-world-jvdm56",
+      "category": "World",
+      "source": "BBC World",
+      "title": "Trump made more than $1bn from crypto in first year back in office",
+      "summary": "The president's crypto income far outpaces his earnings from real estate and Trump-themed items such as watches.",
+      "url": "https://www.bbc.co.uk/news/articles/cvgmv98ez3zo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-07-01T03:31:08.000Z"
+    },
+    {
+      "id": "bbc-zh-1sdb9k6",
+      "category": "中文新闻",
+      "source": "BBC 中文",
+      "title": "郭文貴美國詐騙案以判囚30年告一段落",
+      "summary": "美國紐約南區聯邦法院法官表示，流亡商人郭文貴「利用了那些希望為中國帶來民主的人」，騙取金錢以過奢華生活。",
+      "url": "https://www.bbc.com/zhongwen/articles/cy8dpl03e3xo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-06-30T05:24:58.000Z"
+    },
+    {
+      "id": "bbc-zh-5wq5jv",
+      "category": "中文新闻",
+      "source": "BBC 中文",
+      "title": "27航班、24場比賽 國際足總主席如何穿梭世界盃",
+      "summary": "國際足協主席因凡蒂諾迄今已在整個北美洲累積飛行數以千計的飛行里程。",
+      "url": "https://www.bbc.com/zhongwen/articles/cr5j7q29vmjo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-06-29T11:41:41.000Z"
+    },
+    {
+      "id": "home-assistant-17dosw0",
+      "category": "Smart Home",
+      "source": "Home Assistant Blog",
+      "title": "The Matter upgrade you’ve been waiting for",
+      "summary": "点击查看原文。",
+      "url": "https://www.home-assistant.io/blog/2026/06/23/the-matter-upgrade-youve-been-waiting-for/",
+      "publishedAt": "2026-06-23T00:00:00.000Z"
+    }
+  ],
+  "sources": [
+    {
+      "category": "中文新闻",
+      "source": "BBC 中文",
+      "url": "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"
+    },
+    {
+      "category": "World",
+      "source": "BBC World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "category": "Top Stories",
+      "source": "NPR News",
+      "url": "https://feeds.npr.org/1001/rss.xml"
+    },
+    {
+      "category": "Technology",
+      "source": "The New York Times",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
+      "category": "Smart Home",
+      "source": "Home Assistant Blog",
+      "url": "https://www.home-assistant.io/atom.xml"
+    }
+  ],
+  "failures": []
+}
